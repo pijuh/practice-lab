@@ -1,0 +1,111 @@
+# verify.log — Practice Lab, week01
+# Generated 2026-11-21 12:06 UTC in the Pijuh Academy container. All output below is real.
+# Each '## folder/' header names the folder (inside code/) the commands below it were run in.
+
+$ node -v
+v22.23.5
+[exit 0]
+
+## js-from-zero/  — JavaScript from Zero #1 and #2
+$ node about-me.js
+My name is Amina.
+I live in Nairobi.
+Minutes in a day: 1440
+[exit 0]
+
+$ node about-me-mistake.js
+My name is Amina.
+I live in Nairobi.
+Minutes in a day: 24 * 60
+[exit 0]
+
+$ node profile.js
+string number number
+boolean object undefined
+Kofi has finished 2 courses and studies 4.5 hours a week.
+Active: true. Mentor: null. Graduation: undefined.
+[exit 0]
+
+$ node profile-mistake.js
+${studentName} has finished ${coursesDone} courses and studies ${hoursPerWeek} hours a week.
+[exit 0]
+
+## frameworks/  — Frameworks Explained #1 (jsdom clicks the buttons)
+$ npm ls jsdom
+practice-lab-week01-frameworks@ /home/you/pijuh/frameworks
+`-- jsdom@31.0.1
+[exit 0]
+
+$ node solution/check.js
+before: Buy milk, Call mum, Pay rent -> 1 left
+after:  Call mum -> 1 left
+[exit 0]
+
+$ node vanilla/check.js
+before: Buy milk, Call mum, Pay rent -> 1 left
+after:  Call mum -> 1 left
+[exit 0]
+
+## js-internals/  — JavaScript Internals #1
+$ node challenge.js
+6
+10
+4
+7
+9
+8
+1
+2
+3
+5
+[exit 0]
+
+# determinism check, 20 runs:
+     20 6 10 4 7 9 8 1 2 3 5 
+
+## internet-basics/  — Internet Basics #1
+$ node challenge_solution.js
+Missing packets: 1
+Asking the sender to resend them...
+Rebuilt: Hello Seekers, welcome to the internet!
+[exit 0]
+
+$ diff challenge_solution.js two-lost.js
+11,12c11,12
+< // Packet 1 never arrives
+< const arrivalOrder = [2, 0, 4, 3];
+---
+> // Packets 0, 1 and 3 never arrive
+> const arrivalOrder = [2, 4];
+[exit 1]
+
+$ node two-lost.js
+Missing packets: 0, 1, 3
+Asking the sender to resend them...
+Rebuilt: Hello Seekers, welcome to the internet!
+[exit 0]
+
+## mini-build/
+$ node bill-split.js
+--- Seeker Cafe: bill split ---
+Bill: KES 1200
+Tip (10%): KES 120
+Total: KES 1320
+Friends: 4
+Each pays: KES 330
+[exit 0]
+
+## quiz/  — answer checks
+$ node q1-typeof-null.js
+object
+[exit 0]
+
+$ node q2-timer-vs-promise.js
+sync
+promise
+timer
+[exit 0]
+
+# Housekeeping: frameworks/node_modules/ was deleted after these runs to keep code/ small.
+# Reproduce with: cd frameworks && npm install, then the commands above.
+# NOT RUN: the HTML pages in a real GUI browser (none in this container); jsdom was used instead.

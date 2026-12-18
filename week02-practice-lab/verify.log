@@ -1,0 +1,198 @@
+# verify.log — Practice Lab, week02
+# Generated 2026-11-21 12:02 UTC in the Pijuh Academy container. All output below is real.
+# Each '## folder/' header names the folder (inside code/) the commands below it were run in.
+
+$ node -v
+v22.23.5
+[exit 0]
+
+## mini-build/  — week 1 stretch answer
+$ node bill-split-v2.js
+--- Seeker Cafe: bill split ---
+Chai: KES 1200
+Mandazi: KES 400
+Bill: KES 1600
+Tip (10%): KES 160
+Total: KES 1760
+Each pays: KES 440
+[exit 0]
+
+## js-from-zero/  — JavaScript from Zero #3 and #4
+$ node grade.js
+Score 73: grade B
+[exit 0]
+
+$ sed 's/const score = 73;/const score = 80;/' grade.js > /tmp/grade_80.js && node /tmp/grade_80.js
+Score 80: grade A
+[exit 0]
+
+$ sed 's/const score = 73;/const score = 79;/' grade.js > /tmp/grade_79.js && node /tmp/grade_79.js
+Score 79: grade B
+[exit 0]
+
+$ sed 's/const score = 73;/const score = -5;/' grade.js > /tmp/grade_-5.js && node /tmp/grade_-5.js
+Invalid score
+[exit 0]
+
+$ sed 's/const score = 73;/const score = 101;/' grade.js > /tmp/grade_101.js && node /tmp/grade_101.js
+Invalid score
+[exit 0]
+
+$ node grade-mistake.js
+Score 101: grade A
+[exit 0]
+
+$ node fizzbuzz.js
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+FizzBuzz
+[exit 0]
+
+$ node fizzbuzz-mistake.js
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+Fizz
+[exit 0]
+
+$ node fizzbuzz-mistake.js | tail -3
+13
+14
+Fizz
+[exit 0]
+
+## frameworks/  — Frameworks Explained #2 (server in background, curl in a second shell)
+$ node server.js   (background)
+
+$ curl -s -X POST localhost:3000/todos -H 'Content-Type: application/json' -d '{"text":"Delete me"}'
+{"id":2,"text":"Delete me","done":false}
+[exit 0]
+
+$ curl -s localhost:3000/todos
+[{"id":1,"text":"Learn what a framework is","done":true},{"id":2,"text":"Delete me","done":false}]
+[exit 0]
+
+$ curl -i -s -X DELETE 'localhost:3000/todos?id=2'
+HTTP/1.1 204 No Content
+Date: Sat, 21 Nov 2026 12:03:00 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[exit 0]
+
+$ curl -s localhost:3000/todos
+[{"id":1,"text":"Learn what a framework is","done":true}]
+[exit 0]
+
+$ curl -s -X DELETE 'localhost:3000/todos?id=99'
+{"error":"No to-do with that id"}
+[exit 0]
+
+$ curl -s -X DELETE localhost:3000/todos
+{"error":"No to-do with that id"}
+[exit 0]
+
+--- server.js terminal output ---
+Listening on http://localhost:3000
+POST /todos
+GET /todos
+DELETE /todos
+GET /todos
+DELETE /todos
+DELETE /todos
+
+## js-internals/  — JavaScript Internals #2
+$ node challenge.js
+160
+100
+220 160
+outer
+undefined
+[exit 0]
+
+$ diff challenge.js challenge-fixed.js
+1c1
+< // Your turn: predict all five lines, then run it with node.
+---
+> // Reference fix: let gives each iteration its own i (adds 10, then 20).
+6c6
+<   for (var i = 1; i <= 2; i++) {
+---
+>   for (let i = 1; i <= 2; i++) {
+[exit 1]
+
+$ node challenge-fixed.js
+130
+100
+160 130
+outer
+undefined
+[exit 0]
+
+## internet-basics/  — Internet Basics #2
+$ node challenge_solution.js
+169.254.10.20  -> link-local
+192.0.2.2      -> documentation
+192.0.3.1      -> public
+192.168.0.1    -> private
+8.8.8.8        -> public
+[exit 0]
+
+$ node challenge_solution.js 203.0.113.7 198.51.100.4
+203.0.113.7    -> public
+198.51.100.4   -> public
+[exit 0]
+
+## mini-build/
+$ node grade-report.js
+Student 1: 73 -> B
+Student 2: 88 -> A
+Student 3: 41 -> D
+Student 4: 59 -> C
+Student 5: 102 -> invalid score
+Student 6: 35 -> E
+Student 7: 80 -> A
+Passed: 5 of 7
+[exit 0]
+
+## quiz/  — answer checks
+$ node q1-string-plus.js
+52
+[exit 0]
+
+$ node challenge_solution.js 172.32.0.1 8.8.8.8 10.0.0.5 127.0.0.1
+172.32.0.1     -> public
+8.8.8.8        -> public
+10.0.0.5       -> private
+127.0.0.1      -> loopback
+[exit 0]
+
+
+$ node bonus.js   (internet-basics)
+192.0.2.7      -> documentation
+198.51.100.7   -> documentation
+203.0.113.7    -> documentation
+203.0.114.7    -> public

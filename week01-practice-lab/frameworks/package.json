@@ -1,0 +1,10 @@
+{
+  "name": "practice-lab-week01-frameworks",
+  "private": true,
+  "scripts": {
+    "test": "node solution/check.js && node vanilla/check.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

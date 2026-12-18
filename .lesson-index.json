@@ -1,0 +1,44 @@
+[
+ {
+  "course": "Practice Lab",
+  "n": 1,
+  "slug": "practice-lab",
+  "path": "week01-practice-lab",
+  "live": "2026-12-12T00:00:00"
+ },
+ {
+  "course": "Practice Lab",
+  "n": 2,
+  "slug": "practice-lab",
+  "path": "week02-practice-lab",
+  "live": "2026-12-19T00:00:00"
+ },
+ {
+  "course": "Practice Lab",
+  "n": 3,
+  "slug": "practice-lab",
+  "path": "week03-practice-lab",
+  "live": "2026-12-19T03:30:00"
+ },
+ {
+  "course": "Practice Lab",
+  "n": 4,
+  "slug": "practice-lab",
+  "path": "week04-practice-lab",
+  "live": "2026-12-26T00:00:00"
+ },
+ {
+  "course": "Practice Lab",
+  "n": 5,
+  "slug": "practice-lab",
+  "path": "week05-practice-lab",
+  "live": "2027-01-02T00:00:00"
+ },
+ {
+  "course": "Practice Lab",
+  "n": 6,
+  "slug": "practice-lab",
+  "path": "week06-practice-lab",
+  "live": "2027-01-09T00:00:00"
+ }
+]
