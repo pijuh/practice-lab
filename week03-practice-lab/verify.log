@@ -1,0 +1,80 @@
+# verify.log — Practice Lab #3: Week 3 Challenges Solved (week03-practice-lab)
+# Generated 2026-11-26 18:17 UTC on the Gasine PC (Windows 11, Git Bash). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v24.11.0, npm 11.11.0
+
+## ./
+
+$ node -v
+v24.11.0
+[exit 0]
+
+## mini-build/
+
+$ node grade-report-a-count.js
+Student 1: 73 -> B
+Student 2: 88 -> A
+Student 3: 41 -> D
+Student 4: 59 -> C
+Student 5: 102 -> invalid score
+Student 6: 35 -> E
+Student 7: 80 -> A
+Passed: 5 of 7
+A grades: 2
+[exit 0]
+
+$ node receipt-total.js
+Subtotal: KES 550
+Tip: KES 55
+Total: KES 605
+[exit 0]
+
+## js-from-zero/
+
+$ node functions-solution.js
+385
+1380
+[exit 0]
+
+$ node tip-check.js
+10
+25
+100
+[exit 0]
+
+$ node arrays-solution.js
+Highest score: 91
+[exit 0]
+
+$ node off-by-one.js
+Item 1: KES 120
+Item 2: KES 80
+Item 3: KES undefined
+[exit 0]
+
+$ node no-return.js
+Working inside the function
+Result: undefined
+[exit 0]
+
+## js-internals/
+
+$ node --trace-opt --trace-deopt challenge_solution.js | grep "JSFunction add "
+[marking 0x00eb718a9f91 <JSFunction add (sfi = 000001EC79D34C01)> for optimization to MAGLEV, ConcurrencyMode::kConcurrent, reason: hot and stable]
+[compiling method 0x00eb718a9f91 <JSFunction add (sfi = 000001EC79D34C01)> (target MAGLEV), mode: ConcurrencyMode::kConcurrent]
+[completed compiling 0x00eb718a9f91 <JSFunction add (sfi = 000001EC79D34C01)> (target MAGLEV) - took 0.001, 0.173, 0.005 ms]
+[bailout (kind: deopt-eager, reason: not a Smi): begin. deoptimizing 0x00eb718a9f91 <JSFunction add (sfi = 000001EC79D34C01)>, 0x03b068002829 <Code MAGLEV>, opt id 2, bytecode offset 2, deopt exit 0, FP to SP delta 24, caller SP 0x00d4643fea28, pc 0x0220880477fe]
+[exit 0]
+
+## internet-basics/
+
+$ node dns-ttl.js example.org
+Name: example.org
+  172.66.157.237  ttl=231
+  104.20.26.136  ttl=231
+[exit 0]
+
+
+## frameworks/
+
+# NOT RUN here: LineItem.jsx and Receipt-samosa.jsx are copies of Frameworks Explained #3 files (code/react-receipt/src/LineItem.jsx and code/solution/Receipt.jsx). Their render check ran there (see that verify.log, the Samosa line). Not re-run in this lab.

@@ -22,7 +22,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 |---|---|---|---|---|---|
 | #1 | Challenges Solved | Sat 12 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=52fNa6ySoTI) | [open](https://academy.pijuh.com/courses/practice-lab/episode/1) | [week01-practice-lab](week01-practice-lab/) |
 | #2 | Challenges Solved | Sat 19 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=Awwt4P5AThc) | [open](https://academy.pijuh.com/courses/practice-lab/episode/2) | [week02-practice-lab](week02-practice-lab/) |
-| #3 | Challenges Solved | Sat 19 Dec 2026, 03:30 | at 03:30 | [open](https://academy.pijuh.com/courses/practice-lab/episode/3) | added 19 Dec |
+| #3 | Challenges Solved | Sat 19 Dec 2026, 03:30 | [watch](https://www.youtube.com/watch?v=IsAh__IFMYk) | [open](https://academy.pijuh.com/courses/practice-lab/episode/3) | [week03-practice-lab](week03-practice-lab/) |
 | #4 | Challenges Solved | Sat 26 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/practice-lab/episode/4) | added 26 Dec |
 | #5 | Challenges Solved | Sat 02 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/practice-lab/episode/5) | added 02 Jan |
 | #6 | Challenges Solved | Sat 09 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/practice-lab/episode/6) | added 09 Jan |
