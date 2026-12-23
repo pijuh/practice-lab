@@ -1,0 +1,26 @@
+body {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+  background: #ffffff;
+}
+
+h1 {
+  color: #6d28d9;
+}
+
+li {
+  padding: 4px 0;
+}
+
+.big {
+  font-weight: bold;
+  color: #b45309;
+}
+
+input,
+button {
+  font: inherit;
+  margin: 4px 4px 4px 0;
+  padding: 4px 10px;
+}
