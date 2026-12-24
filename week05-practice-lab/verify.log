@@ -1,0 +1,109 @@
+# verify.log — Practice Lab #5 (week05-practice-lab): answers for JS from Zero #10–12, React #5–7, Internals #7–9, Internet Basics #5, the Lab 4 stretch, and a mini build
+# Generated 2026-12-02 21:32 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+# React answers: each lesson's own app (frameworks-explained/ep07, ep08, ep09) is started on the Vite dev server and its
+
+# page-states.py captures the challenge answer pages in real Chromium. The JSON lines are saved here in frameworks/.
+
+## js-from-zero/
+
+$ node array-methods.js
+Unpaid total: KES 550
+Unpaid customers: Ali, Otieno
+[exit 0]
+
+$ node strings-dates.js
+SEEKER CAFE - Mon 28 Dec 2026
+Chai......   350
+Chapati...    60
+[exit 0]
+
+$ node errors.js
+Skipped: "abc" is not a valid price
+Skipped: "-50" is not a valid price
+Total: 470
+[exit 0]
+
+## js-internals/
+
+$ node promises.js
+2
+6
+5
+4
+3
+1
+[exit 0]
+
+## js-internals/modules/
+
+$ node main.mjs
+c
+b
+main
+[exit 0]
+
+## js-internals/
+
+$ node report-slow.js
+report: 247.614ms
+report lines: 20000
+[exit 0]
+
+$ node report-fast.js
+report: 9.69ms
+report lines: 20000
+[exit 0]
+
+## internet-basics/
+
+$ node udp-server.js > udp.log 2>&1 & P=$!; sleep 1; node udp-three.js; sleep 0.3; cat udp.log; kill $P; rm -f udp.log
+sent 3 datagrams
+UDP server listening on port 4001
+datagram from 127.0.0.1:37534: table 1 is ready
+datagram from 127.0.0.1:37534: table 2 is ready
+datagram from 127.0.0.1:37534: table 3 is ready
+[exit 0]
+
+## mini-build/
+
+$ node order-report.js
+Skipped: bad amount "abc" for Amina
+PAID ORDERS-----
+Wanjiku...   470
+Otieno....   350
+Total.....   820
+[exit 0]
+
+## ./
+
+$ python3 page-states.py > page-states.json; cat page-states.json
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "stretch", "states": [{"step": "start", "html": "<h1>Seeker Cafe</h1>\n  <ul id=\"items\"><li>Chai: KES 350</li><li>Mandazi: KES 120</li></ul>\n  <p>Tip:\n    <button data-tip=\"0\">No tip</button>\n    <button data-tip=\"10\" class=\"big\">10 percent</button>\n    <button data-tip=\"20\">20 percent</button>\n  </p>\n  <p id=\"total\">Subtotal KES 470 + tip KES 47 = KES 517</p>"}, {"step": "click 20 percent", "html": "<h1>Seeker Cafe</h1>\n  <ul id=\"items\"><li>Chai: KES 350</li><li>Mandazi: KES 120</li></ul>\n  <p>Tip:\n    <button data-tip=\"0\">No tip</button>\n    <button data-tip=\"10\" class=\"\">10 percent</button>\n    <button data-tip=\"20\" class=\"big\">20 percent</button>\n  </p>\n  <p id=\"total\">Subtotal KES 470 + tip KES 94 = KES 564</p>"}, {"step": "click No tip", "html": "<h1>Seeker Cafe</h1>\n  <ul id=\"items\"><li>Chai: KES 350</li><li>Mandazi: KES 120</li></ul>\n  <p>Tip:\n    <button data-tip=\"0\" class=\"big\">No tip</button>\n    <button data-tip=\"10\" class=\"\">10 percent</button>\n    <button data-tip=\"20\" class=\"\">20 percent</button>\n  </p>\n  <p id=\"total\">Subtotal KES 470 + tip KES 0 = KES 470</p>"}], "console": []}
+[exit 0]
+
+## frameworks/
+
+$ cd /home/you/pijuh/react-receipt && (npx vite --port 5173 --strictPort > /dev/null 2>&1 &); sleep 4; python3 page-states.py | grep -E '"browser"|"timer"' > /tmp/fw07.json; cat /tmp/fw07.json; pkill -f "vite --port 5173"; exit 0
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "timer", "path": "/check.html#timer", "states": [{"step": "start", "html": "<p>Open for 0 seconds</p>", "title": "react-receipt checks", "console": []}, {"step": "after 2700 ms", "html": "<p>Open for 3 seconds</p>", "title": "react-receipt checks", "console": []}]}
+[exit -15]
+
+$ sleep 1; cd /home/you/pijuh/react-receipt && (npx vite --port 5173 --strictPort > /dev/null 2>&1 &); sleep 4; python3 page-states.py | grep -E '"browser"|"solution"' > /tmp/fw08.json; cat /tmp/fw08.json; pkill -f "vite --port 5173"; exit 0
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "solution", "path": "/check.html#solution", "states": [{"step": "start", "html": "<p>Items in your order: 2</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350<button>Remove Chai</button></li><li>Mandazi: KES 120<button>Remove Mandazi</button></li><li>Tip: KES 47</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><div class=\"card\"><h2>Menu</h2><ul><li>Chai: KES 350 <button>Add Chai</button></li><li>Mandazi: KES 120 <button>Add Mandazi</button></li><li>Samosa: KES 80 <button>Add Samosa</button></li><li>Chapati: KES 60 <button>Add Chapati</button></li></ul></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "console": [{"level": "log", "text": "Menu effect: start"}, {"level": "log", "text": "Menu effect: cleanup"}, {"level": "log", "text": "Menu effect: start"}]}, {"step": "click Add Samosa", "html": "<p>Items in your order: 3</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350<button>Remove Chai</button></li><li>Mandazi: KES 120<button>Remove Mandazi</button></li><li>Samosa: KES 80<button>Remove Samosa</button></li><li>Tip: KES 55</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><div class=\"card\"><h2>Menu</h2><ul><li>Chai: KES 350 <button>Add Chai</button></li><li>Mandazi: KES 120 <button>Add Mandazi</button></li><li>Samosa: KES 80 <button>Add Samosa</button></li><li>Chapati: KES 60 <button>Add Chapati</button></li></ul></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 3 items", "console": [{"level": "log", "text": "Menu effect: start"}, {"level": "log", "text": "Menu effect: cleanup"}, {"level": "log", "text": "Menu effect: start"}]}, {"step": "click Remove Mandazi", "html": "<p>Items in your order: 2</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350<button>Remove Chai</button></li><li>Samosa: KES 80<button>Remove Samosa</button></li><li>Tip: KES 43</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><div class=\"card\"><h2>Menu</h2><ul><li>Chai: KES 350 <button>Add Chai</button></li><li>Mandazi: KES 120 <button>Add Mandazi</button></li><li>Samosa: KES 80 <button>Add Samosa</button></li><li>Chapati: KES 60 <button>Add Chapati</button></li></ul></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "console": [{"level": "log", "text": "Menu effect: start"}, {"level": "log", "text": "Menu effect: cleanup"}, {"level": "log", "text": "Menu effect: start"}]}]}
+[exit -15]
+
+$ sleep 1; cd /home/you/pijuh/react-receipt && (npx vite --port 5173 --strictPort > /dev/null 2>&1 &); sleep 4; python3 page-states.py | grep -E '"browser"|"solution"' > /tmp/fw09.json; cat /tmp/fw09.json; pkill -f "vite --port 5173"; exit 0
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "solution", "path": "/check.html#solution", "states": [{"step": "start", "html": "<p>Items in your order: 2</p><p>Today's special: Chapati and beans, KES 250</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350</li><li>Mandazi: KES 120</li><li>Tip: KES 47</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><button>Hide menu</button><div class=\"card\"><h2>Menu</h2><ul><li>Chai: KES 350 <button>Add Chai</button></li><li>Mandazi: KES 120 <button>Add Mandazi</button></li><li>Samosa: KES 80 <button>Add Samosa</button></li><li>Chapati: KES 60 <button>Add Chapati</button></li></ul></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "console": []}, {"step": "click Hide menu", "html": "<p>Items in your order: 2</p><p>Today's special: Chapati and beans, KES 250</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350</li><li>Mandazi: KES 120</li><li>Tip: KES 47</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><button>Show menu</button><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "console": []}, {"step": "click Show menu", "html": "<p>Items in your order: 2</p><p>Today's special: Chapati and beans, KES 250</p><div class=\"card\"><h2>Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350</li><li>Mandazi: KES 120</li><li>Tip: KES 47</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><button>Hide menu</button><div class=\"card\"><h2>Menu</h2><ul><li>Chai: KES 350 <button>Add Chai</button></li><li>Mandazi: KES 120 <button>Add Mandazi</button></li><li>Samosa: KES 80 <button>Add Samosa</button></li><li>Chapati: KES 60 <button>Add Chapati</button></li></ul></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "console": []}]}
+[exit -15]
+
+$ cp /tmp/fw07.json opentimer-states.json; cp /tmp/fw08.json remove-states.json; cp /tmp/fw09.json toggle-states.json; ls *.json
+opentimer-states.json
+remove-states.json
+toggle-states.json
+[exit 0]
+

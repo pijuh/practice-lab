@@ -1,0 +1,2 @@
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "timer", "path": "/check.html#timer", "states": [{"step": "start", "html": "<p>Open for 0 seconds</p>", "title": "react-receipt checks", "console": []}, {"step": "after 2700 ms", "html": "<p>Open for 3 seconds</p>", "title": "react-receipt checks", "console": []}]}

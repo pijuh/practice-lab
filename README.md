@@ -24,7 +24,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #2 | Challenges Solved | Sat 19 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=Awwt4P5AThc) | [open](https://academy.pijuh.com/courses/practice-lab/episode/2) | [week02-practice-lab](week02-practice-lab/) |
 | #3 | Challenges Solved | Sat 19 Dec 2026, 03:30 | [watch](https://www.youtube.com/watch?v=IsAh__IFMYk) | [open](https://academy.pijuh.com/courses/practice-lab/episode/3) | [week03-practice-lab](week03-practice-lab/) |
 | #4 | Challenges Solved | Wed 23 Dec 2026, 18:00 | [watch](https://www.youtube.com/watch?v=fSAbBoc1D-E) | [open](https://academy.pijuh.com/courses/practice-lab/episode/4) | [week04-practice-lab](week04-practice-lab/) |
-| #5 | Challenges Solved | Thu 24 Dec 2026, 09:00 | at 09:00 | [open](https://academy.pijuh.com/courses/practice-lab/episode/5) | added 24 Dec |
+| #5 | Challenges Solved | Thu 24 Dec 2026, 09:00 | [watch](https://www.youtube.com/watch?v=OCfXjBw7Yw0) | [open](https://academy.pijuh.com/courses/practice-lab/episode/5) | [week05-practice-lab](week05-practice-lab/) |
 | #6 | Challenges Solved | Thu 24 Dec 2026, 19:00 | at 19:00 | [open](https://academy.pijuh.com/courses/practice-lab/episode/6) | added 24 Dec |
 
 ## Your turn challenges
