@@ -1,0 +1,100 @@
+# Practice Lab 6 verify.log — 2026-12-11 10:25 UTC — Linux — node v22.23.5
+## Level 1
+$ cd js-from-zero/modules && npm run challenge
+
+> prices-challenge@1.0.0 challenge
+> node challenge.js
+
+Total with tip: KES 605
+[exit 0]
+
+$ cd js-from-zero/async && node challenge.js
+Chai ready
+Skipped: Samosa is sold out
+Mandazi ready
+Order done
+[exit 0]
+
+$ cd js-from-zero/fetch && portfree && (node server.js & sleep 1; node challenge.js; kill %1)
+Cafe API on http://localhost:3000
+Mandazi...   120
+Left out: 2
+[exit 0]
+
+## Level 2 (React #8-#10 answers, captured from each lesson's own app on the Vite dev server)
+$ python3 frameworks/capture-states.py '/home/you/pijuh' > frameworks/react-states.json && cat frameworks/react-states.json
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "currency", "path": "/check.html#currency", "states": [{"step": "start", "html": "<ul><li>Chai: KES 350</li></ul><ul><li>Chai: USD 2.7</li></ul>", "title": "react-receipt checks", "url": "http://localhost:5173/check.html#currency", "console": []}]}
+{"name": "about", "path": "/check.html#solution", "states": [{"step": "start", "html": "<nav><a class=\"\" href=\"/\" data-discover=\"true\">Home</a> \u00b7 <a aria-current=\"page\" class=\"active\" href=\"/menu\" data-discover=\"true\">Menu</a> \u00b7 <a class=\"\" href=\"/order\" data-discover=\"true\">Order</a> \u00b7 <a class=\"\" href=\"/about\" data-discover=\"true\">About</a></nav><p>Items in your order: 2</p><section><h2>Samosa</h2><p>KES 80</p><button>Add Samosa</button><p><a href=\"/menu\" data-discover=\"true\">Back to the menu</a></p></section><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "react-receipt checks", "url": "http://localhost:5173/check.html#solution", "console": []}, {"step": "link Back to the menu", "html": "<nav><a class=\"\" href=\"/\" data-discover=\"true\">Home</a> \u00b7 <a aria-current=\"page\" class=\"active\" href=\"/menu\" data-discover=\"true\">Menu</a> \u00b7 <a class=\"\" href=\"/order\" data-discover=\"true\">Order</a> \u00b7 <a class=\"\" href=\"/about\" data-discover=\"true\">About</a></nav><p>Items in your order: 2</p><div class=\"card\"><h2>Menu</h2><ul><li><a href=\"/menu/1\" data-discover=\"true\">Chai</a>: KES 350</li><li><a href=\"/menu/2\" data-discover=\"true\">Mandazi</a>: KES 120</li><li><a href=\"/menu/3\" data-discover=\"true\">Samosa</a>: KES 80</li><li><a href=\"/menu/4\" data-discover=\"true\">Chapati</a>: KES 60</li></ul></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "react-receipt checks", "url": "http://localhost:5173/check.html#solution", "console": []}, {"step": "link About", "html": "<nav><a class=\"\" href=\"/\" data-discover=\"true\">Home</a> \u00b7 <a class=\"\" href=\"/menu\" data-discover=\"true\">Menu</a> \u00b7 <a class=\"\" href=\"/order\" data-discover=\"true\">Order</a> \u00b7 <a class=\"active\" href=\"/about\" data-discover=\"true\" aria-current=\"page\">About</a></nav><p>Items in your order: 2</p><section><h2>About Seeker Cafe</h2><p>Chai and snacks since 2026.</p></section><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "react-receipt checks", "url": "http://localhost:5173/check.html#solution", "console": []}]}
+{"name": "navlink", "path": "/check.html#solution", "states": [{"step": "start", "html": "<nav class=\"flex gap-4 bg-violet-700 p-4 text-white\"><a class=\"opacity-80\" href=\"/\" data-discover=\"true\">Home</a><a aria-current=\"page\" class=\"font-bold underline\" href=\"/menu\" data-discover=\"true\">Menu</a><a class=\"opacity-80\" href=\"/order\" data-discover=\"true\">Order</a></nav><p>Items in your order: 2</p><div class=\"mx-auto my-4 max-w-md rounded-xl border border-gray-200 bg-white p-4 shadow-sm\"><h2 class=\"mb-2 text-xl font-semibold text-gray-900\">Menu</h2><ul class=\"divide-y divide-gray-100\"><li class=\"flex justify-between py-2\"><a class=\"text-violet-700 hover:underline\" href=\"/menu/1\" data-discover=\"true\">Chai</a><span class=\"text-gray-600\">KES 350</span></li><li class=\"flex justify-between py-2\"><a class=\"text-violet-700 hover:underline\" href=\"/menu/2\" data-discover=\"true\">Mandazi</a><span class=\"text-gray-600\">KES 120</span></li><li class=\"flex justify-between py-2\"><a class=\"text-violet-700 hover:underline\" href=\"/menu/3\" data-discover=\"true\">Samosa</a><span class=\"text-gray-600\">KES 80</span></li><li class=\"flex justify-between py-2\"><a class=\"text-violet-700 hover:underline\" href=\"/menu/4\" data-discover=\"true\">Chapati</a><span class=\"text-gray-600\">KES 60</span></li></ul></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "react-receipt checks", "url": "http://localhost:5173/check.html#solution", "console": []}, {"step": "link Order", "html": "<nav class=\"flex gap-4 bg-violet-700 p-4 text-white\"><a class=\"opacity-80\" href=\"/\" data-discover=\"true\">Home</a><a class=\"opacity-80\" href=\"/menu\" data-discover=\"true\">Menu</a><a class=\"font-bold underline\" href=\"/order\" data-discover=\"true\" aria-current=\"page\">Order</a></nav><p>Items in your order: 2</p><div class=\"mx-auto my-4 max-w-md rounded-xl border border-gray-200 bg-white p-4 shadow-sm\"><h2 class=\"mb-2 text-xl font-semibold text-gray-900\">Receipt</h2><section><h1>Seeker Cafe</h1><ul><li>Chai: KES 350</li><li>Mandazi: KES 120</li><li>Tip: KES 47</li></ul><p>Tip rate: 10 percent</p><button>No tip</button><button>10 percent</button><button>20 percent</button><button>Clear order</button></section></div><div><h2>Order for guest</h2><input placeholder=\"Customer name\" value=\"\"><form><input placeholder=\"Special request\" value=\"\"><button type=\"submit\">Save request</button></form><p>Last request: none yet</p></div><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "url": "http://localhost:5173/check.html#solution", "console": []}, {"step": "link Home", "html": "<nav class=\"flex gap-4 bg-violet-700 p-4 text-white\"><a class=\"font-bold underline\" href=\"/\" data-discover=\"true\" aria-current=\"page\">Home</a><a class=\"opacity-80\" href=\"/menu\" data-discover=\"true\">Menu</a><a class=\"opacity-80\" href=\"/order\" data-discover=\"true\">Order</a></nav><p>Items in your order: 2</p><section><h1>Seeker Cafe</h1><p>Today's special: Chapati and beans, KES 250</p></section><div><p>Customers served: 0</p><button>Serve a customer</button></div>", "title": "Seeker Cafe: 2 items", "url": "http://localhost:5173/check.html#solution", "console": []}]}
+[exit 0]
+
+## Level 3 (React internals #1-#3)
+$ cd react-internals && python3 run-demo.py dom-changes.jsx 'click:20 percent' 'click:Hide thanks'
+root: <section><p class="normal">Tip: 10 percent</p><p>Thank you!</p><button>20 percent</button><button>Hide thanks</button></section>
+--- click:20 percent
+console: 20 percent: nodes added 0, removed 0, text edits 1, attribute edits 1
+root: <section><p class="big">Tip: 20 percent</p><p>Thank you!</p><button>20 percent</button><button>Hide thanks</button></section>
+--- click:Hide thanks
+console: Hide thanks: nodes added 0, removed 1, text edits 0, attribute edits 0
+root: <section><p class="big">Tip: 20 percent</p><button>20 percent</button><button>Hide thanks</button></section>
+[exit 0]
+
+$ cd react-internals && python3 run-demo.py console-order.jsx 'click:Add'
+console: render List
+console: render Line Chai
+console: layout effect List
+console: effect Line Chai
+root: <ul><li>Chai</li></ul><button>Add</button>
+--- click:Add
+console: render List
+console: render Line Chai
+console: render Line Samosa
+console: layout effect List
+console: effect Line Chai
+console: effect Line Samosa
+root: <ul><li>Chai</li><li>Samosa</li></ul><button>Add</button>
+[exit 0]
+
+$ cd react-internals && python3 run-demo.py four-updates.jsx 'click:Click once'
+root: <p>Served: 0</p><button>Click once</button>
+--- click:Click once
+root: <p>Served: 10</p><button>Click once</button>
+[exit 0]
+
+## Cross-track
+$ cd internet-basics && node private-ip.js
+192.168.1.100   private
+10.0.0.5        private
+172.20.4.1      private
+172.32.0.1      public
+8.8.8.8         public
+41.90.64.10     public
+[exit 0]
+
+## Lab 5 stretch
+$ cd stretch && node order-report.js
+Skipped: bad amount "abc" for Amina
+PAID ORDERS-----
+Wanjiku...   470
+Otieno....   350
+Total.....   820
+UNPAID ORDERS---
+Ali.......   200
+Owed......   200
+[exit 0]
+
+## Mini build
+$ cd mini-build && portfree && (node server.js & sleep 1; node menu-board.js; kill %1)
+Cafe API on http://localhost:3000
+AVAILABLE NOW---
+Chai......   350
+Mandazi...   120
+One of each, with a 10% tip: KES 517
+Order 101: received
+[exit 0]
+
+$ cd mini-build && node menu-board.js
+Could not reach the cafe: fetch failed
+[exit 0]
+

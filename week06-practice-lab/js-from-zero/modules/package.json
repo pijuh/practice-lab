@@ -1,0 +1,8 @@
+{
+  "name": "prices-challenge",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "challenge": "node challenge.js"
+  }
+}
